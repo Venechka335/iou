@@ -1,0 +1,15 @@
+import random
+
+nu = "1234567890-=qwasedrftgyhujikolp;[']zxbcvn.m,?!@#$#%^&*"
+nu = list(nu)
+length = int(input("Введите длину пароля: "))
+
+password_chars = []
+for _ in range(length):
+    char = random.choice(nu)
+    password_chars.append(char)
+
+password = "".join(password_chars)
+
+
+print(password)
